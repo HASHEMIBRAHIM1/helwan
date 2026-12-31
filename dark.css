@@ -897,11 +897,11 @@ main > .wrap > .blk:last-child{padding-bottom:0}
 /* حكاية اليوم */
 .storyday__c{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:34px;align-items:center;text-decoration:none;color:var(--paper);border:1px solid rgba(239,234,226,.14);border-radius:18px;padding:22px;background:linear-gradient(180deg,rgba(239,234,226,.035),rgba(239,234,226,0))}
 .storyday__img{overflow:hidden;border-radius:12px;background:#0b0b0d;aspect-ratio:3/4}
-.storyday__img img{width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:grayscale(1) contrast(1.05)}
+.storyday__img img{width:100%;height:104%;object-fit:cover;object-position:50% 0;filter:grayscale(1) brightness(1.12) contrast(.96)}
 .storyday__b h3{font-family:var(--display),serif;font-size:clamp(24px,3vw,38px);margin:8px 0 12px;line-height:1.15}
 .storyday__b p{color:var(--paper-2);font-size:0.9375rem;line-height:1.85;margin:0 0 18px;max-width:56ch}
 .storyday__go{color:var(--gold);font-size:0.8125rem;letter-spacing:.02em}
-.storyday__c:hover .storyday__img img{filter:grayscale(0) contrast(1.05)}
+.storyday__c:hover .storyday__img img{filter:grayscale(0) brightness(1.06)}
 @media (max-width:760px){.storyday__c{grid-template-columns:1fr;gap:16px;padding:16px}.storyday__img{aspect-ratio:3/4;max-width:340px}}
 
 /* --- بطاقة المشاركة --- */
@@ -952,7 +952,7 @@ main > .wrap > .blk:last-child{padding-bottom:0}
 /* ---------- /stats ---------- */
 .stats .kvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .stats .kv{border:1px solid var(--hair-2);border-radius:14px;padding:16px}
-.stats .kv b{display:block;font-family:var(--body,system-ui),sans-serif;font-size:2.6rem;line-height:1.25;color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.stats .kv b{display:block;font-family:'IBM Plex Sans Arabic','Plex Fallback',Tahoma,Arial,sans-serif;font-weight:600;font-size:2.6rem;line-height:1.25;color:var(--gold);font-variant-numeric:tabular-nums;letter-spacing:.06em}
 .stats .kv span{font-size:0.8125rem;color:var(--paper-2)}
 .stats .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .stats .fact{border:1px solid var(--hair-2);border-radius:14px;padding:14px 16px}
@@ -1265,3 +1265,8 @@ html{scroll-padding-top:104px}
 .card__init .ph__ico{position:absolute;left:13px;bottom:13px;width:22px;height:22px;color:var(--gold);opacity:.40;z-index:2}
 .card__init .ph__ico svg{display:block;width:22px;height:22px}
 .card__init .ph__ico path,.card__init .ph__ico circle,.card__init .ph__ico rect,.card__init .ph__ico ellipse,.card__init .ph__ico line,.card__init .ph__ico polyline,.card__init .ph__ico polygon{stroke-dashoffset:0!important}
+.img-fb{position:relative;width:100%;height:100%;min-height:100%}
+.storycard__img .img-fb{aspect-ratio:16/10;height:auto}
+.storyday__img .img-fb,.card__media .img-fb{position:absolute;inset:0}
+.face .img-fb span,.av .img-fb span{font-size:1rem;text-shadow:none}
+.face .img-fb::before,.face .img-fb::after,.av .img-fb::before,.av .img-fb::after{display:none}

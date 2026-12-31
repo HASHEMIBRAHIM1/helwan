@@ -159,3 +159,29 @@
   window.addEventListener('resize',onScroll);
   onScroll();
 })();
+
+(function(){
+  var SEL='.card__media img,.storycard__img img,.storyday__img img,.face img,.av img';
+  function letterFor(img){
+    var host=img.closest('.card,.storycard,.storyday__c,.face,.av');
+    var t=(img.getAttribute('alt')||'').replace(/^غلاف حكاية\s*/,'').trim();
+    if(!t&&host){var n=host.querySelector('.card__name,.storycard__t,h3');t=n?n.textContent.trim():(host.getAttribute('title')||'').trim();}
+    return (t||'؟').charAt(0);
+  }
+  function fallback(img){
+    if(!img||img.dataset.fb) return;
+    img.dataset.fb='1';
+    var box=document.createElement('div');
+    box.className='card__init img-fb';
+    var s=document.createElement('span'); s.textContent=letterFor(img);
+    box.appendChild(s);
+    img.replaceWith(box);
+  }
+  window.__imgFallback=fallback;
+  document.addEventListener('error',function(e){
+    var t=e.target; if(t&&t.tagName==='IMG'&&t.matches(SEL)) fallback(t);
+  },true);
+  document.querySelectorAll(SEL).forEach(function(i){
+    if(i.complete&&i.naturalWidth===0&&(i.currentSrc||i.getAttribute('src'))) fallback(i);
+  });
+})();

@@ -134,7 +134,7 @@
     var a=document.createElement('a'); a.className='card'; a.href='athletes/'+d.s+'.html';
     var med=document.createElement('div'); med.className='card__media';
     if(d.p){var ph=document.createElement('img'); ph.src='photos/'+(d.ph||d.s+'.webp'); ph.loading='lazy'; ph.alt=d.n;
-      ph.onerror=function(){this.style.display='none'}; med.appendChild(ph);}
+      ph.onerror=function(){if(window.__imgFallback) window.__imgFallback(this); else this.style.display='none'}; med.appendChild(ph);}
     else {var ini=document.createElement('div'); ini.className='card__init';
       var wm=document.createElement('span'); wm.className='ph__ico'; wm.innerHTML=(SI[d.sp]||'');
       ini.appendChild(wm);
