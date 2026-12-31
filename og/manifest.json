@@ -1,0 +1,506 @@
+[
+ {
+  "name": "عبد العال أحمد راشد",
+  "en": "Abdel Aal Rashed",
+  "sport": "مصارعة",
+  "years": [
+   1952
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/abdel-aal-rashed-57806.webp",
+  "doc": "موثّق",
+  "slug": "abdel-aal-rashed-57806"
+ },
+ {
+  "name": "عبد المنعم الجندي",
+  "en": "Abdel Moneim El-Guindi",
+  "sport": "ملاكمة",
+  "years": [
+   1960
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "abdel-moneim-el-guindi-1824"
+ },
+ {
+  "name": "عبير عبدالرحمن خليل محمود خليل",
+  "en": "Abeer Abdelrahman",
+  "sport": "رفع الأثقال",
+  "years": [
+   2008,
+   2012
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "abeer-abdelrahman-116282"
+ },
+ {
+  "name": "أحمد أسامة الجندي",
+  "en": "Ahmed El-Gendy",
+  "sport": "خماسي حديث",
+  "years": [
+   2018,
+   2020,
+   2024
+  ],
+  "g": 1,
+  "s": 1,
+  "b": 0,
+  "photo": "../photos/ahmed-el-gendy-2502916.webp",
+  "doc": "موثّق",
+  "slug": "ahmed-el-gendy-2502916"
+ },
+ {
+  "name": "أحمد إسماعيل الشامي",
+  "en": "Ahmed Ismail",
+  "sport": "ملاكمة",
+  "years": [
+   2004
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/ahmed-ismail-106329.webp",
+  "doc": "موثّق",
+  "slug": "ahmed-ismail-106329"
+ },
+ {
+  "name": "علاء الدين أحمد السيد أبو القاسم",
+  "en": "Alaaeldin Abouelkassem",
+  "sport": "سلاح",
+  "years": [
+   2012,
+   2016,
+   2020,
+   2024
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "../photos/alaaeldin-abouelkassem-123357.webp",
+  "doc": "موثّق",
+  "slug": "alaaeldin-abouelkassem-123357"
+ },
+ {
+  "name": "محمد أحمد أنور مصباح",
+  "en": "Anwar Mesbah",
+  "sport": "رفع الأثقال",
+  "years": [
+   1936
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 0,
+  "photo": "../photos/anwar-mesbah-55545.webp",
+  "doc": "موثّق",
+  "slug": "anwar-mesbah-55545"
+ },
+ {
+  "name": "عطية محمد حمودة",
+  "en": "Attia Hamouda",
+  "sport": "رفع الأثقال",
+  "years": [
+   1948
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "attia-hamouda-55538"
+ },
+ {
+  "name": "فريد سميكة",
+  "en": "Farid Simaika",
+  "sport": "غطس",
+  "years": [
+   1928
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 1,
+  "photo": "../photos/farid-simaika-46417.webp",
+  "doc": "موثّق",
+  "slug": "farid-simaika-46417"
+ },
+ {
+  "name": "فريال عبد العزيز أشرف",
+  "en": "Feryal Abdelaziz",
+  "sport": "كاراتيه",
+  "years": [
+   2020
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 0,
+  "photo": "../photos/feryal-abdelaziz-142274.webp",
+  "doc": "موثّق",
+  "slug": "feryal-abdelaziz-142274"
+ },
+ {
+  "name": "جيانا محمد فاروق لطفي",
+  "en": "Giana Farouk",
+  "sport": "كاراتيه",
+  "years": [
+   2020
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "giana-farouk-142275"
+ },
+ {
+  "name": "هداية أحمد ملاك وهبه",
+  "en": "Hedaya Malak",
+  "sport": "تايكوندو",
+  "years": [
+   2012,
+   2016,
+   2020
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 2,
+  "photo": "../photos/hedaya-malak-125353.webp",
+  "doc": "موثّق",
+  "slug": "hedaya-malak-125353"
+ },
+ {
+  "name": "هشام حسن مصباح",
+  "en": "Hesham Mesbah",
+  "sport": "جودو",
+  "years": [
+   2004,
+   2008,
+   2012
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "hesham-mesbah-106745"
+ },
+ {
+  "name": "إبراهيم مصطفى",
+  "en": "Ibrahim Moustafa",
+  "sport": "مصارعة",
+  "years": [
+   1924,
+   1928,
+   1936
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 0,
+  "photo": "../photos/ibrahim-moustafa-57798.webp",
+  "doc": "موثّق",
+  "slug": "ibrahim-moustafa-57798"
+ },
+ {
+  "name": "إبراهيم أحمد عرابي",
+  "en": "Ibrahim Orabi",
+  "sport": "مصارعة",
+  "years": [
+   1936,
+   1948
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "ibrahim-orabi-57800"
+ },
+ {
+  "name": "إبراهيم حسنين شمس",
+  "en": "Ibrahim Shams",
+  "sport": "رفع الأثقال",
+  "years": [
+   1936,
+   1948
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/ibrahim-shams-55560.webp",
+  "doc": "موثّق",
+  "slug": "ibrahim-shams-55560"
+ },
+ {
+  "name": "وصيف إبراهيم",
+  "en": "Ibrahim Wasif",
+  "sport": "رفع الأثقال",
+  "years": [
+   1936
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/ibrahim-wasif-55562.webp",
+  "doc": "موثّق",
+  "slug": "ibrahim-wasif-55562"
+ },
+ {
+  "name": "كرم محمد جابر إبراهيم",
+  "en": "Karam Gaber",
+  "sport": "مصارعة",
+  "years": [
+   2004,
+   2008,
+   2012
+  ],
+  "g": 1,
+  "s": 1,
+  "b": 0,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "karam-gaber-107665"
+ },
+ {
+  "name": "خضر السيد التوني",
+  "en": "Khadr El-Touni",
+  "sport": "رفع الأثقال",
+  "years": [
+   1936,
+   1948
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 0,
+  "photo": "../photos/khadr-el-touni-55533.webp",
+  "doc": "موثّق",
+  "slug": "khadr-el-touni-55533"
+ },
+ {
+  "name": "محمود شعبان عبدالله فياض",
+  "en": "Mahmoud Fayad",
+  "sport": "رفع الأثقال",
+  "years": [
+   1948
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 0,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "mahmoud-fayad-55534"
+ },
+ {
+  "name": "علي محمود حسن",
+  "en": "Mahmoud Hassan",
+  "sport": "مصارعة",
+  "years": [
+   1948,
+   1952
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "../photos/mahmoud-hassan-57779.webp",
+  "doc": "موثّق",
+  "slug": "mahmoud-hassan-57779"
+ },
+ {
+  "name": "محمد علي أحمد رشوان",
+  "en": "Mohamed Ali Rashwan",
+  "sport": "جودو",
+  "years": [
+   1984,
+   1988
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "../photos/mohamed-ali-rashwan-34262.webp",
+  "doc": "موثّق",
+  "slug": "mohamed-ali-rashwan-34262"
+ },
+ {
+  "name": "محمد علي رضا",
+  "en": "Mohamed Aly",
+  "sport": "ملاكمة",
+  "years": [
+   2004
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "../photos/mohamed-aly-106359.webp",
+  "doc": "موثّق",
+  "slug": "mohamed-aly-106359"
+ },
+ {
+  "name": "محمد السيد سامي صلاح الدين ندا صالح",
+  "en": "Mohamed El-Sayed",
+  "sport": "سلاح",
+  "years": [
+   2018,
+   2020,
+   2024
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/mohamed-el-sayed-2502902.webp",
+  "doc": "موثّق",
+  "slug": "mohamed-el-sayed-2502902"
+ },
+ {
+  "name": "محمد السيد حافظ",
+  "en": "Mohamed Elsayed",
+  "sport": "ملاكمة",
+  "years": [
+   2004
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/mohamed-elsayed-106350.webp",
+  "doc": "موثّق",
+  "slug": "mohamed-elsayed-106350"
+ },
+ {
+  "name": "محمد إبراهيم السيد السيد",
+  "en": "Mohamed Ibrahim El-Sayed",
+  "sport": "مصارعة",
+  "years": [
+   2020,
+   2024
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/mohamed-ibrahim-el-sayed-142352.webp",
+  "doc": "موثّق",
+  "slug": "mohamed-ibrahim-el-sayed-142352"
+ },
+ {
+  "name": "محمد إيهاب يوسف أحمد محمود",
+  "en": "Mohamed Ihab",
+  "sport": "رفع الأثقال",
+  "years": [
+   2016
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "mohamed-ihab-133608"
+ },
+ {
+  "name": "محمد عثمان السيد",
+  "en": "Osman El-Sayed",
+  "sport": "مصارعة",
+  "years": [
+   1960
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "osman-el-sayed-57807"
+ },
+ {
+  "name": "صالح محمد سليمان",
+  "en": "Saleh Soliman",
+  "sport": "رفع الأثقال",
+  "years": [
+   1936
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 0,
+  "photo": "../photos/saleh-soliman-55561.webp",
+  "doc": "موثّق",
+  "slug": "saleh-soliman-55561"
+ },
+ {
+  "name": "سارة سمير السيد محمد أحمد",
+  "en": "Sara Ahmed",
+  "sport": "رفع الأثقال",
+  "years": [
+   2014,
+   2016,
+   2024
+  ],
+  "g": 0,
+  "s": 1,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "sara-ahmed-129926"
+ },
+ {
+  "name": "السيد محمد نصير",
+  "en": "Sayed Nosseir",
+  "sport": "رفع الأثقال",
+  "years": [
+   1928
+  ],
+  "g": 1,
+  "s": 0,
+  "b": 0,
+  "photo": "../photos/sayed-nosseir-55552.webp",
+  "doc": "موثّق",
+  "slug": "sayed-nosseir-55552"
+ },
+ {
+  "name": "سيف عيسى",
+  "en": "Seif Eissa",
+  "sport": "تايكوندو",
+  "years": [
+   2014,
+   2020,
+   2024
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/seif-eissa-2103312.webp",
+  "doc": "موثّق",
+  "slug": "seif-eissa-2103312"
+ },
+ {
+  "name": "تامر صلاح علي عبده بيومي",
+  "en": "Tamer Bayoumi",
+  "sport": "تايكوندو",
+  "years": [
+   2004,
+   2012
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "../photos/tamer-bayoumi-108181.webp",
+  "doc": "موثّق",
+  "slug": "tamer-bayoumi-108181"
+ },
+ {
+  "name": "طارق يحيى فؤاد عبد العظيم",
+  "en": "Tarek Yehia",
+  "sport": "رفع الأثقال",
+  "years": [
+   2008,
+   2012
+  ],
+  "g": 0,
+  "s": 0,
+  "b": 1,
+  "photo": "",
+  "doc": "موثّق",
+  "slug": "tarek-yehia-116336"
+ }
+]

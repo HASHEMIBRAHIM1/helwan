@@ -1,0 +1,172 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ستاد السلام · مجسم ثلاثي الأبعاد · أبطال مصر</title>
+<meta name="description" content="ستاد مصر في العاصمة الإدارية الجديدة مجسم ثلاثي الأبعاد بيتحرك في المتصفح: ٣ مدرجات، مضمار ٤٠٠ متر، سقف على ٣٢ سارية، وواجهة ١١ ألف لوح أزرق وتركواز. السعة ٩٣٬٩٤٠.">
+<link rel="canonical" href="https://abtal-misr.vercel.app/stadium/">
+<meta name="theme-color" content="#040405">
+<meta property="og:site_name" content="EGYPT OLYMPIC ARCHIVE">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ستاد مصر · مجسم ثلاثي الأبعاد · أبطال مصر">
+<meta property="og:description" content="مجسم ثلاثي الأبعاد لستاد مصر في العاصمة الإدارية الجديدة، بيتحرك في المتصفح من غير أي برنامج.">
+<meta property="og:url" content="https://abtal-misr.vercel.app/stadium/">
+<meta property="og:image" content="https://abtal-misr.vercel.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="stylesheet" href="../../fonts.css">
+<link rel="stylesheet" href="../../dark.css">
+<link rel="stylesheet" href="stadium.css">
+<style>@media (max-width:720px){.st{height:68vh!important;min-height:420px!important}.st__hud--views{bottom:8px}.st__hud--bottom{bottom:58px}}</style>
+</head><body>
+<nav class="nav" id="nav">
+  <a class="brand" href="../../index.html"><b>أبطال مصر</b><i lang="en" dir="ltr">EGYPT OLYMPIC ARCHIVE</i></a>
+  <div class="links" id="navlinks">
+    <a href="../../athletes/index.html">اللاعبون</a>
+    <a href="../../stories.html">الحكايات</a>
+    <a href="../../sports/index.html">الرياضات</a>
+    <a href="../../sectors/index.html">القطاعات</a>
+    <a href="../../projects/index.html" aria-current="page">المشاريع</a>
+    <a href="../../stats.html">الأرقام</a>
+    <a href="../../hall.html">المشاهير</a>
+    <a href="../../charts.html">الإحصاء</a>
+    <a href="../../games.html">الدورات</a>
+    <a href="../../about.html">عن الأرشيف</a>
+    <a href="../../search.html">البحث</a>
+  </div>
+  <div class="tools">
+    <div class="hs" id="hs"><span class="hs__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="/icons.svg#i-search"></use></svg></span><input id="hsq" class="hs__in" type="search" placeholder="ابحث: اسم، رياضة، ميدالية، دورة" data-base="../../" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hsres" aria-autocomplete="list" aria-label="البحث"><div class="hs__panel" id="hsres" role="listbox" hidden></div></div>
+    <button class="iconbtn menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navlinks"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/icons.svg#i-menu"></use></svg></button>
+  </div>
+</nav>
+<main id="main" tabindex="-1">
+
+<section class="st" id="viewer" aria-label="مجسم ستاد السلام ثلاثي الأبعاد">
+  <div class="st__stage" id="stage"></div>
+  <template id="fbtpl"><div class="st__fb"><picture><source media="(max-width:720px)" srcset="stadium-fallback-phone.jpg"><img src="stadium-fallback.jpg" alt="ستاد السلام — صورة ثابتة للمجسم" width="1440" height="900" decoding="async"></picture><p class="st__fbnote">المجسم التفاعلي محتاج متصفح بيفعّل الـ3D. دي صورة للملعب من نفس المجسم.</p></div></template>
+
+  <div class="st__grain" aria-hidden="true"></div>
+  <div class="st__vig" aria-hidden="true"></div>
+
+  <div class="st__hud st__hud--top">
+    <div class="st__crumb"><a href="../../index.html">الرئيسية</a><span>/</span><a href="../../projects/index.html">المشاريع</a><span>/</span><b>ستاد السلام</b></div>
+    <h1 class="st__title">ستاد السلام</h1>
+    <p class="st__place">السلام، القاهرة</p>
+  </div>
+
+  <div class="st__hud st__hud--views" role="group" aria-label="زوايا الكاميرا">
+    <button type="button" data-view="aerial" class="st__v is-on">من برّه</button>
+    <button type="button" data-view="facade" class="st__v">الواجهة</button>
+    <button type="button" data-view="inside" class="st__v">من جوّه</button>
+    <button type="button" data-view="bowl" class="st__v">المدرجات</button>
+    <button type="button" data-view="top" class="st__v">من فوق</button>
+  </div>
+
+  <div class="st__hud st__hud--bottom">
+    <p class="st__hint"><span class="st__k">اسحب</span> تدوّر · <span class="st__k">عجلة الماوس أو إصبعين</span> تقرّب</p>
+    <button type="button" id="fs" class="st__fs" aria-label="ملء الشاشة">ملء الشاشة</button>
+  </div>
+
+  <div class="st__load" id="loader" role="status" aria-live="polite">
+    <div class="st__load__in">
+      <span class="st__load__n" id="lnum">٠</span>
+      <div class="st__load__bar"><i id="bar"></i></div>
+      <p id="ltxt">بنجهّز المجسم</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="st-stats" aria-label="أرقام ستاد السلام"><div><dt>السعة</dt><dd>٣٠٬٠٠٠</dd></div><div><dt>المدرجات</dt><dd>مدرج واحد</dd></div><div><dt>المضمار</dt><dd>أربعمية متر</dd></div><div><dt>السقف</dt><dd>على المدرج الرئيسي</dd></div></section>
+</div>
+
+<div class="wrap">
+
+<section class="st-sec">
+  <div class="sechead"><h2><i aria-hidden="true"></i>اللي جوّاه</h2><span class="more">خمسة عناصر</span></div>
+  <div class="st-parts"><article class="st-part" data-goto="bowl"><span class="st-part__no">١</span><h3>المدرجات</h3><p>مدرج واحد بيلف حوالين الملعب، اتوسّع قبل كأس العالم للشباب ٢٠٠٩.</p></article><article class="st-part" data-goto="inside"><span class="st-part__no">٢</span><h3>المضمار</h3><p>مضمار ٤٠٠ متر حوالين النجيلة.</p></article><article class="st-part" data-goto="top"><span class="st-part__no">٣</span><h3>السقف</h3><p>سقف على المدرج الرئيسي بس.</p></article><article class="st-part" data-goto="facade"><span class="st-part__no">٤</span><h3>الواجهة</h3><p>واجهة خرسانية بسيطة.</p></article><article class="st-part" data-goto="inside"><span class="st-part__no">٥</span><h3>الملعب</h3><p>نجيلة جوه المضمار.</p></article></div></section>
+
+<section class="st-sec">
+  <div class="sechead"><h2><i aria-hidden="true"></i>الأرقام والمكان</h2><a class="more" href="../../projects/index.html">كل المنشآت</a></div>
+  <div class="st-facts"><div><dt>السعة</dt><dd>٣٠٬٠٠٠</dd></div><div><dt>الملعب</dt><dd>١٠٥ × ٦٨ متر</dd></div><div><dt>المضمار</dt><dd>أربعمية متر</dd></div><div><dt>المدرجات</dt><dd>مدرج واحد</dd></div><div class="st-facts__wide"><dt>العنوان</dt><dd>مدينة السلام، القاهرة</dd></div><div class="st-facts__wide"><dt>الوصول</dt><dd>طريق الإسماعيلية الصحراوي، الوصول بالعربية.</dd></div></div>
+  <p class="st-note"><b>عن المجسم:</b> مبني بشكل المنشأة الحقيقية — مدرج واحد حوالين مضمار ٤٠٠ متر، بسقف على المدرج الرئيسي. مش صورة ومش موديل جاهز، وبيتحمّل مع الصفحة نفسها وبيشتغل على الموبايل.<br>
+  <b>المصدر:</b> ويكيبيديا — <a href="https://en.wikipedia.org/wiki/Al_Salam_Stadium" target="_blank" rel="noopener nofollow">Al Salam Stadium</a> · StadiumDB.</p>
+</section>
+
+</div>
+
+<footer class="foot"><div class="foot__in">
+  <div>
+    <a class="brand" href="../../index.html"><b>أبطال مصر</b></a>
+    <p>أرشيف رياضي مصري. الأولمبيون من ١٩١٢، وسجل موسّع لرياضيين من كل الألعاب.<br>
+    البيانات من Olympedia وWikidata. الصور من Olympedia وويكيميديا كومنز برخصة حرة، وكل صورة مكتوب مصدرها.<br>
+    المحتوى متاح تحت CC BY-SA ٤.٠.</p>
+  </div>
+  <div style="text-align:left">
+    <p class="latin" lang="en" dir="ltr" style="letter-spacing:.20em;text-transform:uppercase">EGYPT OLYMPIC ARCHIVE</p>
+    <p style="margin-top:8px">آخر تحديث: ١٧ ديسمبر ٢٠٢٦</p>
+    <p style="margin-top:10px">إعداد وتطوير: هاشم إبراهيم</p>
+    <p style="margin-top:10px"><a href="../../about.html">عن الأرشيف</a> · <a href="../../how.html">كيف اتعمل</a> · <a href="../../rights.html">حقوق الصور والبيانات</a> · <a href="../../accessibility.html">الوصولية</a> · <a href="../../search.html">البحث المتقدم</a> · <a href="../../data.json">البيانات المفتوحة</a> · <a href="../../data.csv">CSV</a></p>
+  </div>
+</div></footer>
+</main>
+<script src="../../app.js" defer></script>
+<script src="../../search.js" defer></script>
+<script>window.__VENUE = {"slug": "salam", "camScale": 1.0, "fitBoost": 0.74, "fitWidth": 1.06, "wall": 19, "infield": [180, 127], "bowl": {"tiers": [{"a": 88, "b": 62, "y": 1, "rows": 30, "d": 0.8, "r": 0.52}], "seatA": "#d3c894", "seatB": "#c0b47e"}, "trackColor": "#2a5aa0", "seatFreq": 1, "roof": "main", "shell": {"a": 133, "b": 107, "h": 15, "pilasters": 44, "color": "#cfc9bb", "trim": "#e3ddd0", "emis": 0.4, "gates": 4, "gateFix": true, "gateGlow": true}, "wing": {"x": -140, "z": 0, "w": 34, "d": 92, "h": 16, "color": "#cfc9bb", "roof": "#b8b1a1"}, "canopy": {"side": -1.5707963, "half": 1.0, "a0": 94, "b0": 68, "a1": 134, "b1": 108, "y0": 19.5, "y1": 15.4, "camber": 0.35, "skirt": 1.0, "struts": 11, "ribs": 16, "color": "#c6c8ba", "rough": 1.0, "metal": 0.0}, "towers": 4, "towerA": 128, "towerB": 100, "towerH": 44, "towerW": 0.6, "towerRot": 0};</script>
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]});}
+  var bar=document.getElementById('bar'), ln=document.getElementById('lnum'), lt=document.getElementById('ltxt');
+  window.__STADIUM={
+    onProgress:function(p,label){
+      bar.style.transform='scaleX('+p+')';
+      ln.textContent=ar(Math.round(p*100));
+      if(label) lt.textContent=label;
+    }
+  };
+  var done=false;
+  function reveal(){
+    if(done) return; done=true;
+    document.documentElement.classList.add('is-ready');
+    var l=document.getElementById('loader');
+    if(l) setTimeout(function(){l.style.display='none';},900);
+  }
+  window.addEventListener('stadium-ready',reveal);
+  function hasGL(){
+    try{
+      var c=document.createElement('canvas');
+      return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+    }catch(e){ return false; }
+  }
+  function showFallback(){
+    var tpl=document.getElementById('fbtpl'), stage=document.getElementById('stage');
+    if(tpl && stage && tpl.content){
+      stage.parentNode.insertBefore(tpl.content.cloneNode(true), stage);
+      stage.style.display='none';
+    }
+    document.documentElement.classList.add('no-webgl');
+    var l=document.getElementById('loader'); if(l) l.style.display='none';
+    document.documentElement.classList.add('is-ready');
+  }
+  function boot(){
+    import('./stadium3d.js?v=bb3e6111').then(function(){ setTimeout(reveal,4000); }).catch(function(e){
+      lt.textContent='المجسم مش راضي يتحمل';
+      showFallback();
+      console.error(e);
+    });
+  }
+  if(/[?&]nogl=1/.test(location.search) || !hasGL()){ showFallback(); return; }
+  if('requestIdleCallback' in window) requestIdleCallback(boot,{timeout:900});
+  else setTimeout(boot,60);
+  document.querySelectorAll('[data-goto]').forEach(function(el){
+    el.addEventListener('click',function(){
+      var v=el.getAttribute('data-goto');
+      var b=document.querySelector('[data-view="'+v+'"]');
+      if(b) b.click();
+      var sec=document.getElementById('viewer');
+      if(sec) sec.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+})();
+</script>
+</body></html>

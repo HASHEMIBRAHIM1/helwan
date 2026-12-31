@@ -1,0 +1,175 @@
+{
+ "generated_from": "medals.json",
+ "totals": {
+  "gold": 9,
+  "silver": 12,
+  "bronze": 20,
+  "total": 41,
+  "medalists": 34,
+  "reallocated": 2,
+  "double_winners": 7
+ },
+ "by_games": [
+  {
+   "year": 1928,
+   "city_ar": "أمستردام",
+   "gold": 2,
+   "silver": 1,
+   "bronze": 1,
+   "total": 4
+  },
+  {
+   "year": 1936,
+   "city_ar": "برلين",
+   "gold": 2,
+   "silver": 1,
+   "bronze": 2,
+   "total": 5
+  },
+  {
+   "year": 1948,
+   "city_ar": "لندن",
+   "gold": 2,
+   "silver": 2,
+   "bronze": 1,
+   "total": 5
+  },
+  {
+   "year": 1952,
+   "city_ar": "هلسنكي",
+   "gold": 0,
+   "silver": 0,
+   "bronze": 1,
+   "total": 1
+  },
+  {
+   "year": 1960,
+   "city_ar": "روما",
+   "gold": 0,
+   "silver": 1,
+   "bronze": 1,
+   "total": 2
+  },
+  {
+   "year": 1984,
+   "city_ar": "لوس أنجليس",
+   "gold": 0,
+   "silver": 1,
+   "bronze": 0,
+   "total": 1
+  },
+  {
+   "year": 2004,
+   "city_ar": "أثينا",
+   "gold": 1,
+   "silver": 1,
+   "bronze": 3,
+   "total": 5
+  },
+  {
+   "year": 2008,
+   "city_ar": "بكين",
+   "gold": 0,
+   "silver": 0,
+   "bronze": 2,
+   "total": 2
+  },
+  {
+   "year": 2012,
+   "city_ar": "لندن",
+   "gold": 0,
+   "silver": 3,
+   "bronze": 1,
+   "total": 4
+  },
+  {
+   "year": 2016,
+   "city_ar": "ريو دي جانيرو",
+   "gold": 0,
+   "silver": 0,
+   "bronze": 3,
+   "total": 3
+  },
+  {
+   "year": 2020,
+   "city_ar": "طوكيو",
+   "gold": 1,
+   "silver": 1,
+   "bronze": 4,
+   "total": 6
+  },
+  {
+   "year": 2024,
+   "city_ar": "باريس",
+   "gold": 1,
+   "silver": 1,
+   "bronze": 1,
+   "total": 3
+  }
+ ],
+ "by_sport": [
+  {
+   "sport_ar": "رفع الأثقال",
+   "gold": 5,
+   "silver": 4,
+   "bronze": 6,
+   "total": 15
+  },
+  {
+   "sport_ar": "مصارعة",
+   "gold": 2,
+   "silver": 3,
+   "bronze": 3,
+   "total": 8
+  },
+  {
+   "sport_ar": "تايكوندو",
+   "gold": 0,
+   "silver": 0,
+   "bronze": 4,
+   "total": 4
+  },
+  {
+   "sport_ar": "ملاكمة",
+   "gold": 0,
+   "silver": 1,
+   "bronze": 3,
+   "total": 4
+  },
+  {
+   "sport_ar": "جودو",
+   "gold": 0,
+   "silver": 1,
+   "bronze": 1,
+   "total": 2
+  },
+  {
+   "sport_ar": "خماسي حديث",
+   "gold": 1,
+   "silver": 1,
+   "bronze": 0,
+   "total": 2
+  },
+  {
+   "sport_ar": "سلاح",
+   "gold": 0,
+   "silver": 1,
+   "bronze": 1,
+   "total": 2
+  },
+  {
+   "sport_ar": "غطس",
+   "gold": 0,
+   "silver": 1,
+   "bronze": 1,
+   "total": 2
+  },
+  {
+   "sport_ar": "كاراتيه",
+   "gold": 1,
+   "silver": 0,
+   "bronze": 1,
+   "total": 2
+  }
+ ]
+}

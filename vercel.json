@@ -1,0 +1,264 @@
+{
+ "headers": [
+  {
+   "source": "/photos/:path*",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/covers/:path*",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/og/:path*",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/fonts/:path*",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/dark.css",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/fonts.css",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/app.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/search.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/share.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/icons.svg",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/data.json",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  },
+  {
+   "source": "/search-index.json",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=300, stale-while-revalidate=86400"
+    }
+   ]
+  }
+ ],
+ "redirects": [
+  {
+   "source": "/athletes/hadi-husein-wd-Q125071223.html",
+   "destination": "/athletes/hady-hussein.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/tasnim-roshdy-wd-Q125071956.html",
+   "destination": "/athletes/tassnim-roshdy.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/farida-magdi-wd-Q125030561.html",
+   "destination": "/athletes/farida-magdy.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/ahmed-fayad-wd-Q122423347.html",
+   "destination": "/athletes/ahmed-fayyad.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/abdelrahman-sameh-new-050.html",
+   "destination": "/athletes/abdelrahman-sameh-2502922.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/ahmed-el-sayed-wd-Q112707147.html",
+   "destination": "/athletes/ahmed-el-sayed-2103292.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/hossam-hassan-wd-Q28019638.html",
+   "destination": "/athletes/hossam-hassan-125153.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/karim-abokahla-wl.html",
+   "destination": "/athletes/karim-abokahla-155555.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mahmoud-el-sayad-new-044.html",
+   "destination": "/athletes/mahmoud-el-sayad-1303160.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mahmoud-hafez-wd-Q125630284.html",
+   "destination": "/athletes/mahmoud-hafez-700470.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mahmoud-hamdy-wd-Q27237570.html",
+   "destination": "/athletes/mahmoud-hamdy-142322.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mohamed-moussa-wd-Q41563044.html",
+   "destination": "/athletes/mohamed-moussa-24785.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mohamed-salah-wd-Q132731641.html",
+   "destination": "/athletes/mohamed-salah-125157.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mohamed-shahin-wd-Q28008116.html",
+   "destination": "/athletes/mohamed-shahin-24807.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/saleh-selim.html",
+   "destination": "/athletes/saleh-selim-24802.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/hadi-husein-wd-Q125071223",
+   "destination": "/athletes/hady-hussein.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/tasnim-roshdy-wd-Q125071956",
+   "destination": "/athletes/tassnim-roshdy.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/farida-magdi-wd-Q125030561",
+   "destination": "/athletes/farida-magdy.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/ahmed-fayad-wd-Q122423347",
+   "destination": "/athletes/ahmed-fayyad.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/abdelrahman-sameh-new-050",
+   "destination": "/athletes/abdelrahman-sameh-2502922.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/ahmed-el-sayed-wd-Q112707147",
+   "destination": "/athletes/ahmed-el-sayed-2103292.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/hossam-hassan-wd-Q28019638",
+   "destination": "/athletes/hossam-hassan-125153.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/karim-abokahla-wl",
+   "destination": "/athletes/karim-abokahla-155555.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mahmoud-el-sayad-new-044",
+   "destination": "/athletes/mahmoud-el-sayad-1303160.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mahmoud-hafez-wd-Q125630284",
+   "destination": "/athletes/mahmoud-hafez-700470.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mahmoud-hamdy-wd-Q27237570",
+   "destination": "/athletes/mahmoud-hamdy-142322.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mohamed-moussa-wd-Q41563044",
+   "destination": "/athletes/mohamed-moussa-24785.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mohamed-salah-wd-Q132731641",
+   "destination": "/athletes/mohamed-salah-125157.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/mohamed-shahin-wd-Q28008116",
+   "destination": "/athletes/mohamed-shahin-24807.html",
+   "permanent": true
+  },
+  {
+   "source": "/athletes/saleh-selim",
+   "destination": "/athletes/saleh-selim-24802.html",
+   "permanent": true
+  }
+ ]
+}
