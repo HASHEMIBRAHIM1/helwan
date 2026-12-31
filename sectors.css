@@ -1,0 +1,265 @@
+/* ============================================================
+   أبطال مصر — كروت القطاعات (/sectors/)
+   نظام مستقل: كلاساته sx- مالهاش علاقة بأي كلاس في dark.css.
+   يُحمَّل بعد dark.css. مفيش لمس للهيدر ولا اللوجو ولا الباترن.
+   ============================================================ */
+
+.sx-grid{
+  --sx-t2:#A8A29A;          /* لابلز صغيرة — تباين 6.4:1 على ink-3 */
+  --sx-gold:#E4CFA0;        /* رقم الميدالية */
+  display:grid;
+  grid-template-columns:repeat(12,minmax(0,1fr));
+  gap:clamp(10px,1.3vw,18px);
+  align-items:stretch;
+}
+
+/* ---------- الكارت ---------- */
+.sx{
+  --acc:#8C867D;
+  --acc-t:#BDB6AB;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  grid-column:span 3;
+  min-width:0;
+  background:var(--ink-3);
+  border:1px solid rgba(239,234,226,.10);
+  transition:border-color .35s ease,background .35s ease;
+}
+.sx--md{grid-column:span 4}
+.sx--feat{grid-column:span 6;flex-direction:row;align-items:stretch}
+.sx:hover{border-color:rgba(239,234,226,.26)}
+.sx:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+
+/* ---------- الغلاف ---------- */
+.sx__m{
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:4/3;
+  background:var(--ink-2);
+  isolation:isolate;
+}
+.sx--md .sx__m{aspect-ratio:3/2}
+.sx--feat .sx__m{aspect-ratio:auto;flex:0 0 52%;width:52%}
+/* شبكة ورق تقني */
+.sx__m::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    repeating-linear-gradient(to right,rgba(239,234,226,.045) 0 1px,transparent 1px 22px),
+    repeating-linear-gradient(to bottom,rgba(239,234,226,.045) 0 1px,transparent 1px 22px);
+  mask-image:radial-gradient(120% 100% at 50% 45%,#000 30%,transparent 100%);
+  -webkit-mask-image:radial-gradient(120% 100% at 50% 45%,#000 30%,transparent 100%);
+}
+/* غسلة لون القطاع */
+.sx__m::after{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(105% 90% at 72% 6%,var(--acc) 0%,transparent 58%);
+  opacity:.20;
+}
+.sx__cov{
+  position:absolute;inset:0;z-index:1;width:100%;height:100%;
+  fill:none;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform 1.1s cubic-bezier(.2,.7,.2,1);
+}
+.sx__cov .l1{stroke:var(--acc-t);stroke-width:2.2;opacity:.95}
+.sx__cov .l2{stroke:var(--acc-t);stroke-width:1.3;opacity:.8}
+.sx__cov .l3{stroke:var(--acc-t);stroke-width:1}
+.sx__cov .f1{fill:var(--acc-t);stroke:none}
+.sx__cov .f2{fill:var(--acc);stroke:none;opacity:.85}
+.sx__cov .f3{fill:var(--acc);stroke:none;opacity:.12}
+.sx:hover .sx__cov{transform:scale(1.025)}
+/* شارة اللعبة */
+.sx__chip{
+  position:absolute;z-index:3;inset-block-start:11px;inset-inline-start:11px;
+  width:34px;height:34px;display:grid;place-items:center;border-radius:2px;
+  background:rgba(4,4,5,.74);border:1px solid rgba(239,234,226,.22);
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  color:var(--acc-t);
+}
+.sx__chip svg{width:20px;height:20px}
+/* الاسم اللاتيني */
+.sx__lat{
+  position:absolute;z-index:3;inset-block-end:11px;left:12px;right:auto;
+  max-width:calc(100% - 24px);white-space:nowrap;
+  font-size:.5625rem;letter-spacing:.26em;color:rgba(239,234,226,.80);
+  font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;
+}
+
+/* ---------- البلاطة ---------- */
+.sx__b{
+  position:relative;z-index:2;
+  display:flex;flex-direction:column;
+  padding:14px 15px 15px;
+  border-top:2px solid var(--acc);
+  background:var(--ink-3);
+}
+.sx--feat .sx__b{
+  flex:1 1 48%;min-width:0;justify-content:center;
+  border-top:0;border-inline-start:2px solid var(--acc);
+  padding:26px 24px;
+}
+.sx__kick{
+  font-size:.625rem;letter-spacing:.16em;color:var(--sx-gold);
+  margin-bottom:10px;
+}
+.sx__t{
+  font-family:var(--display),sans-serif;font-weight:700;
+  font-size:1.125rem;line-height:1.3;color:var(--paper);
+}
+.sx--md .sx__t{font-size:1.1875rem}
+.sx--feat .sx__t{font-size:clamp(1.5rem,2vw,1.875rem);line-height:1.15}
+.sx__lead{display:flex;align-items:baseline;gap:8px;margin-top:12px}
+.sx__lead b{
+  font-family:var(--display),sans-serif;font-weight:700;
+  font-size:1.75rem;line-height:1;color:var(--paper);
+  font-variant-numeric:tabular-nums;letter-spacing:-.01em;
+}
+.sx--md .sx__lead b{font-size:2rem}
+.sx--feat .sx__lead b{font-size:clamp(2.5rem,3.4vw,3.25rem)}
+.sx__lead span{font-size:.75rem;color:var(--sx-t2)}
+.sx__row{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:12px}
+.sx__badge{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.75rem;line-height:1.4;color:var(--sx-t2);
+  border:1px solid var(--hair);border-radius:2px;padding:3px 8px;
+}
+.sx__badge b{font-weight:700;font-variant-numeric:tabular-nums;color:var(--paper)}
+.sx__badge.is-gold{color:var(--sx-gold);border-color:rgba(185,152,87,.42);background:rgba(185,152,87,.09)}
+.sx__badge.is-gold b{color:var(--sx-gold);font-size:.8125rem}
+.sx__mic{width:13px;height:13px;flex:none;color:var(--sx-gold)}
+.sx__sub{font-size:.6875rem;color:var(--sx-t2);font-variant-numeric:tabular-nums}
+.sx__go{
+  display:inline-flex;align-items:center;gap:6px;margin-top:20px;
+  font-size:.75rem;letter-spacing:.04em;color:var(--paper);
+  border-bottom:1px solid rgba(239,234,226,.3);padding-bottom:3px;
+  align-self:flex-start;
+}
+.sx__arrow{width:15px;height:15px;flex:none}
+.sx:hover .sx__go{border-bottom-color:var(--sx-gold);color:var(--sx-gold)}
+
+/* ---------- الكارت العريض: دفتر أرقام حقيقي ---------- */
+.sx__led{
+  display:flex;align-items:flex-end;flex-wrap:wrap;
+  gap:0;margin-top:18px;
+}
+.sx__led>div{position:relative;padding-inline-end:18px;min-width:0}
+.sx__led>div+div{padding-inline-start:18px}
+.sx__led>div+div::before{
+  content:'';position:absolute;inset-inline-start:0;top:4px;bottom:4px;width:1px;background:var(--hair);
+}
+.sx__led dd{
+  font-family:var(--display),sans-serif;font-weight:700;
+  font-size:1.625rem;line-height:1;color:var(--paper);
+  font-variant-numeric:tabular-nums;
+}
+.sx__led .is-lead dd{font-size:clamp(2.5rem,3.4vw,3.25rem);letter-spacing:-.02em}
+.sx__led .is-gold dd{color:var(--sx-gold)}
+.sx__led dt{font-size:.6875rem;line-height:1.6;color:var(--sx-t2);margin-top:9px;white-space:nowrap}
+
+/* ---------- شريط «كل الرياضات» ---------- */
+.sx-band{
+  position:relative;display:flex;align-items:center;gap:clamp(12px,2vw,26px);
+  margin-top:clamp(10px,1.3vw,18px);padding:20px clamp(16px,2vw,26px);
+  border:1px solid var(--hair);background:var(--ink-2);overflow:hidden;
+  transition:border-color .35s ease,background .35s ease;
+}
+.sx-band::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:url("pattern.svg");background-size:340px 157px;opacity:.05;
+}
+.sx-band__t{
+  position:relative;font-family:var(--display),sans-serif;font-weight:700;
+  font-size:1.125rem;color:var(--paper);white-space:nowrap;
+}
+.sx-band__p{position:relative;font-size:.75rem;color:var(--sx-t2);line-height:1.7}
+.sx-band__go{position:relative;margin-inline-start:auto;color:var(--gold);width:24px;height:24px;transition:transform .4s ease}
+.sx-band__go .sx__arrow{width:24px;height:24px}
+.sx-band:hover{border-color:rgba(185,152,87,.4);background:#0D0D10}
+.sx-band:hover .sx-band__go{transform:translateX(-4px)}
+
+/* ---------- هيدر الصفحة ---------- */
+.sx-hd{position:relative;padding:calc(92px + clamp(20px,3.2vw,48px)) var(--pad) clamp(24px,3vw,38px)}
+.sx-hd__in{max-width:var(--max);margin:0 auto}
+.sx-hd__crumb{
+  font-size:.75rem;letter-spacing:.16em;color:var(--mute);
+  margin-bottom:clamp(14px,2vw,28px);
+}
+.sx-hd__crumb a{border-bottom:1px solid var(--hair);padding-bottom:2px}
+.sx-hd__crumb a:hover{color:var(--paper)}
+.sx-hd__crumb span{color:var(--dim);margin:0 8px}
+.sx-hd__grid{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(18px,4vw,64px)}
+.sx-hd h1{
+  font-family:var(--display),sans-serif;font-weight:700;
+  font-size:clamp(44px,7vw,104px);line-height:.95;letter-spacing:-.03em;color:var(--paper);
+}
+.sx-hd__lede{font-size:.875rem;line-height:1.95;color:#BDB8B0;margin-top:clamp(12px,1.6vw,22px);max-width:54ch}
+.sx-hd__ledger{display:flex;flex-wrap:wrap;gap:clamp(16px,2.6vw,40px);padding-bottom:4px}
+.sx-hd__ledger>div{position:relative;min-width:0}
+.sx-hd__ledger>div+div{padding-inline-start:clamp(16px,2.6vw,40px)}
+.sx-hd__ledger>div+div::before{
+  content:'';position:absolute;inset-inline-start:0;top:2px;bottom:2px;width:1px;background:var(--hair-2);
+}
+.sx-hd__ledger dt{font-size:.6875rem;letter-spacing:.12em;color:#A8A29A;margin-bottom:8px;white-space:nowrap}
+.sx-hd__ledger dd{
+  font-family:var(--display),sans-serif;font-weight:700;
+  font-size:clamp(22px,2.3vw,30px);line-height:1;color:var(--paper);font-variant-numeric:tabular-nums;
+}
+.sx-hd__bar{display:flex;gap:3px;height:6px;margin-top:clamp(20px,2.6vw,32px);border-radius:1px;overflow:hidden}
+.sx-hd__bar i{display:block;height:100%;min-width:3px;opacity:.85}
+
+.sx-blk{padding-top:clamp(20px,2.6vw,34px)!important}
+
+/* ---------- ريسبونسيف ---------- */
+@media (max-width:1180px){
+  .sx-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .sx,.sx--sm,.sx--md{grid-column:span 3}
+  .sx--feat{grid-column:span 6}
+  .sx--feat .sx__m{flex:0 0 46%}
+  .sx--feat .sx__b{flex:1 1 54%}
+  .sx--feat .sx__t{font-size:1.5rem}
+  .sx--feat .sx__lead b{font-size:2.5rem}
+}
+@media (max-width:760px){
+  .sx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .sx,.sx--sm,.sx--md{grid-column:span 1}
+  .sx--feat{grid-column:span 2;flex-direction:column}
+  .sx--feat .sx__m{aspect-ratio:16/10;width:100%;flex:none}
+  .sx--feat .sx__b{width:100%;border-inline-start:0;border-top:2px solid var(--acc);padding:14px 14px 16px}
+  .sx__m,.sx--md .sx__m{aspect-ratio:4/3}
+  .sx__b{padding:11px 12px 13px}
+  .sx__t,.sx--md .sx__t{font-size:1rem}
+  .sx--feat .sx__t{font-size:1.375rem}
+  .sx__lead{margin-top:9px;gap:6px}
+  .sx__lead b,.sx--md .sx__lead b{font-size:1.5rem}
+  .sx--feat .sx__lead b{font-size:2.25rem}
+  .sx__lead span{font-size:.6875rem}
+  .sx__row{margin-top:9px;gap:6px}
+  .sx__badge{font-size:.6875rem;padding:2px 6px;gap:5px}
+  .sx__badge.is-gold b{font-size:.75rem}
+  .sx__mic{width:12px;height:12px}
+  .sx__sub{font-size:.625rem}
+  .sx__chip{width:28px;height:28px;inset-block-start:8px;inset-inline-start:8px}
+  .sx__chip svg{width:16px;height:16px}
+  .sx__lat{font-size:.5rem;inset-block-end:8px;left:9px;right:auto}
+  .sx__led{margin-top:12px}
+  .sx__led>div{padding-inline-end:12px}
+  .sx__led>div+div{padding-inline-start:12px}
+  .sx__led dd{font-size:1.25rem}
+  .sx__led .is-lead dd{font-size:2.25rem}
+  .sx__led dt{font-size:.625rem;margin-top:6px}
+  .sx-band{padding:14px;gap:10px;flex-wrap:wrap}
+  .sx-band__t{font-size:1rem}
+  .sx-band__p{font-size:.6875rem;flex:1 1 100%;order:3}
+  .sx-hd{padding:calc(82px + 12px) 20px 20px}
+  .sx-hd__grid{grid-template-columns:1fr;gap:20px;align-items:start}
+  .sx-hd h1{font-size:clamp(38px,11.5vw,54px)}
+  .sx-hd__ledger{gap:12px 16px;padding-top:14px;border-top:1px solid var(--hair);padding-bottom:0}
+  .sx-hd__ledger>div+div{padding-inline-start:16px}
+  .sx-hd__ledger dt{font-size:.625rem}
+  .sx-hd__lede{font-size:.8125rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .sx,.sx__cov,.sx__more-go,.sx__go{transition:none!important}
+  .sx:hover .sx__cov{transform:none}
+}
+@media print{.sx{break-inside:avoid}}
